@@ -2,6 +2,7 @@ import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { ProductModule } from './product/product.module';
 import { Product } from './product/entities/product.entity';
+import { BooksModule } from './books/books.module';
 
 @Module({
   imports: [
@@ -18,6 +19,7 @@ import { Product } from './product/entities/product.entity';
       logging: false,
     }),
     ProductModule,
+    BooksModule,
   ],
   controllers: [],
   providers: [],
